@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "Plantation de vanille",
+    "location": "Sava",
+    "image": "https://images.pexels.com/photos/7771236/pexels-photo-7771236.jpeg",
+    "category": "plantation"
+  },
+  {
+    "id": 2,
+    "title": "Marché d'Antananarivo",
+    "location": "Tana",
+    "image": "https://images.pexels.com/photos/2340458/pexels-photo-2340458.jpeg",
+    "category": "marché"
+  },
+  {
+    "id": 3,
+    "title": "Plat de Romazava",
+    "location": "National",
+    "image": "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg",
+    "category": "cuisine"
+  },
+  {
+    "id": 4,
+    "title": "Lémuriens dans la nature",
+    "location": "Andasibe",
+    "image": "https://images.pexels.com/photos/40945/lemur-madagascar-monkey-baby-40945.jpeg",
+    "category": "nature"
+  },
+  {
+    "id": 5,
+    "title": "Baobabs de Morondava",
+    "location": "Menabe",
+    "image": "https://images.pexels.com/photos/164570/pexels-photo-164570.jpeg",
+    "category": "paysage"
+  },
+  {
+    "id": 6,
+    "title": "Préparation du ravitoto",
+    "location": "Côte Est",
+    "image": "https://images.pexels.com/photos/1029432/pexels-photo-1029432.jpeg",
+    "category": "cuisine"
+  }
+]

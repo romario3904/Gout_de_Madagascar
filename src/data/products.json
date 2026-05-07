@@ -1,0 +1,74 @@
+﻿[
+  {
+    "id": 1,
+    "name": "Vanille Bourbon",
+    "category": "epice",
+    "origin": "Sava, Madagascar",
+    "price": "12€",
+    "image": "https://th.bing.com/th/id/OIP.rFhdINWzsgSZDjSBw80vUQHaFj?w=242&h=181&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
+    "description": "Gousses de vanille noires et charnues, arôme intense et persistant.",
+    "flavor": "Doux, floral, légèrement épicé",
+    "usage": "Pâtisserie, crèmes, desserts, infusions",
+    "badge": "Coup de cœur"
+  },
+  {
+    "id": 2,
+    "name": "Poivre Sauvage",
+    "category": "epice",
+    "origin": "Forêt de Masoala",
+    "price": "8€",
+    "image": "https://th.bing.com/th/id/OIP.-suO5v5d5bXAjSmKp5EKaAHaEK?w=306&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
+    "description": "Poivre aux arômes boisés et fruités, récolté en forêt primaire.",
+    "flavor": "Boisé, fruité, légèrement piquant",
+    "usage": "Viandes, poissons, sauces",
+    "badge": ""
+  },
+  {
+    "id": 3,
+    "name": "Girofle",
+    "category": "epice",
+    "origin": "Analanjirofo",
+    "price": "6€",
+    "image": "https://th.bing.com/th/id/OIP.kngm31_MErZmJodEVeAq_QHaHa?w=187&h=187&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
+    "description": "Clous de girofle entiers, très parfumés, qualité supérieure.",
+    "flavor": "Puissant, chaud, légèrement amer",
+    "usage": "Plats en sauce, vin chaud, pâtisserie",
+    "badge": ""
+  },
+  {
+    "id": 4,
+    "name": "Miel de Forêt",
+    "category": "miel",
+    "origin": "Parc National d'Andasibe",
+    "price": "15€",
+    "image": "https://th.bing.com/th/id/OIP.Msr_bhKezOGQb4pDt9gcnwHaDt?w=349&h=174&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
+    "description": "Miel sauvage aux notes boisées et médicinales.",
+    "flavor": "Corsé, boisé, légèrement amer",
+    "usage": "Petit-déjeuner, maux de gorge",
+    "badge": "Premium"
+  },
+  {
+    "id": 5,
+    "name": "Rhum Arrangé Vanille",
+    "category": "boisson",
+    "origin": "Nosy Be",
+    "price": "25€",
+    "image": "https://th.bing.com/th/id/OIP.M0fqT1FOWfs4JnRVBm9WuQHaHa?w=208&h=208&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
+    "description": "Rhum blanc macéré avec gousses de vanille pendant 6 mois.",
+    "flavor": "Doux, vanillé, légèrement sucré",
+    "usage": "Digestif, cocktails",
+    "badge": ""
+  },
+  {
+    "id": 6,
+    "name": "Litchis Séchés",
+    "category": "fruit",
+    "origin": "Toamasina",
+    "price": "10€",
+    "image": "https://th.bing.com/th/id/OIP.YwSRuT0g2aWgKIJxatK9twHaGv?w=219&h=199&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
+    "description": "Litchis déshydratés naturellement, sans sucre ajouté.",
+    "flavor": "Doux, floral, légèrement acidulé",
+    "usage": "Snacking, pâtisserie, salades de fruits",
+    "badge": "Bio"
+  }
+]

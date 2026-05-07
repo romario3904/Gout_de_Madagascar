@@ -1,0 +1,42 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-madagascar-cream font-poppins text-gray-800;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-playfair;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-madagascar-yellow text-madagascar-green px-6 py-3 rounded-full font-semibold 
+           hover:bg-yellow-500 transition-all duration-300 transform hover:scale-105 
+           inline-block shadow-lg;
+  }
+  
+  .btn-secondary {
+    @apply border-2 border-madagascar-green text-madagascar-green px-6 py-3 rounded-full font-semibold 
+           hover:bg-madagascar-green hover:text-white transition-all duration-300 inline-block;
+  }
+  
+  .container-custom {
+    @apply container mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  .section-title {
+    @apply text-3xl md:text-4xl font-bold text-madagascar-green mb-4 text-center;
+  }
+  
+  .section-subtitle {
+    @apply text-lg text-gray-600 text-center max-w-2xl mx-auto mb-12;
+  }
+}

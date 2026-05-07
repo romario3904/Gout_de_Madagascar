@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "title": "La culture de la vanille à Madagascar",
+    "date": "15 Mars 2025",
+    "author": "Rakoto Andrian",
+    "category": "Culture",
+    "image": "https://images.pexels.com/photos/7720970/pexels-photo-7720970.jpeg?w=600&h=400&fit=crop",
+    "excerpt": "Découvrez les secrets de la vanille Bourbon, cultivée dans la région de Sava, entre tradition et savoir-faire ancestral.",
+    "content": "Madagascar produit 80% de la vanille mondiale...",
+    "readTime": "5 min"
+  },
+  {
+    "id": 2,
+    "title": "Les épices rares de la forêt de Masoala",
+    "date": "2 Mars 2025",
+    "author": "Claire Rasoa",
+    "category": "Produits",
+    "image": "https://images.pexels.com/photos/551974/pexels-photo-551974.jpeg?w=600&h=400&fit=crop",
+    "excerpt": "Partez à la découverte du poivre sauvage, du girofle et autres trésors épicés de la côte est.",
+    "content": "La forêt tropicale de Masoala regorge d'épices uniques...",
+    "readTime": "4 min"
+  },
+  {
+    "id": 3,
+    "title": "Les festivals culinaires à Madagascar",
+    "date": "20 Février 2025",
+    "author": "Mamy Randria",
+    "category": "Événements",
+    "image": "https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?w=600&h=400&fit=crop",
+    "excerpt": "Le MITM (Marché International du Tourisme de Madagascar) célèbre la gastronomie locale.",
+    "content": "Chaque année, les chefs malgaches se réunissent...",
+    "readTime": "6 min"
+  }
+]

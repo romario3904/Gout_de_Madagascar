@@ -1,0 +1,26 @@
+﻿[
+  {
+    "id": 1,
+    "name": "Sophie Martin",
+    "location": "Paris, France",
+    "comment": "La vanille Bourbon est exceptionnelle ! Je la recommande à tous les passionnés de pâtisserie. L'authenticité est au rendez-vous."
+  },
+  {
+    "id": 2,
+    "name": "Marc Dubois",
+    "location": "Lyon, France",
+    "comment": "Le poivre sauvage a transformé mes plats. Une découverte extraordinaire, je n'utilise plus que ça !"
+  },
+  {
+    "id": 3,
+    "name": "Isabelle Moreau",
+    "location": "Bruxelles, Belgique",
+    "comment": "Des produits de grande qualité, un service impeccable et des saveurs qui voyagent. Merci pour ce dépaysement culinaire."
+  },
+  {
+    "id": 4,
+    "name": "Thomas Leroy",
+    "location": "Genève, Suisse",
+    "comment": "Le rhum arrangé vanille est un délice. Livraison rapide et soignée. Je recommande vivement !"
+  }
+]
